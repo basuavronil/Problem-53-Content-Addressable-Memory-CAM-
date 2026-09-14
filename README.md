@@ -24,3 +24,6 @@ search_data [7:0] -->| [Search Key]=====>| 8-bit Entry 2 |==>|----> match_found
 ### Waveform
 <img width="935" height="196" alt="image" src="https://github.com/user-attachments/assets/97d7366a-3671-4eb9-9567-6226483758b9" />
 
+### Simulation Terminal 
+<img width="449" height="176" alt="image" src="https://github.com/user-attachments/assets/7f9f35f7-717e-402a-8d89-10994089640d" />
+
