@@ -19,3 +19,8 @@ search_data [7:0] -->| [Search Key]=====>| 8-bit Entry 2 |==>|----> match_found
                      |                   | 8-bit Entry 3 |   |----> match_addr [1:0]
                      |                   +---------------+   |
                      +---------------------------------------+
+```
+
+### Waveform
+<img width="935" height="196" alt="image" src="https://github.com/user-attachments/assets/97d7366a-3671-4eb9-9567-6226483758b9" />
+
